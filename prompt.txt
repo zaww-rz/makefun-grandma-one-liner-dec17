@@ -1,0 +1,16 @@
+Task summary (builder brief, 2026-12-17): Build a free make.fun one-liner entry
+for "Grandma's Funniest One-Liner"
+(slug u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e, pool $2,
+deadline 2026-12-20 04:15 WIB, no entry fee). Read the official kit RULES.txt
+first; the entry is one line of at most 120 characters — the funniest text a
+grandma would send — written by main.py to /output/entry.txt and judged
+pairwise on: really a grandma text, the joke lands, grandma voice/typing,
+works in one read, freshness. Diverge at least 10 candidates across at least 3
+angle families, discard the 2 most obvious per family, duel the finalist in
+both orders against the best internal candidate, the obvious field template,
+and a shadow champion (scene + number + stakes + punch last); write an
+evaluator's-eye sentence, a numeric hypothesis, and a premortem. Package
+locally with main.py, test_entry.py, README.md, MIT LICENSE, prompt.txt, a CI
+verify workflow, and a HANDOFF for the parent agent, who creates the public
+repo, bundles transcripts, and submits. No entry fee, no prize claim, no
+betting/sponsoring.
